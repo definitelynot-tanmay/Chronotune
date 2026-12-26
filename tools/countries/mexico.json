@@ -55,7 +55,8 @@
    ["Margarita Cueto", "Presentimiento de Amor"],
    ["Margarita Cueto", "Desesperación"],
    ["Margarita Cueto", "Panamá"],
-   ["Margarita Cueto", "El Retorno"]
+   ["Margarita Cueto", "El Retorno"],
+   ["Trío Tariácuri", "Canción del Campo"]
   ],
   "1940": [
    ["Jorge Negrete", "Ay, Jalisco no te Rajes"],
@@ -66,7 +67,12 @@
    ["Trío Los Panchos", "Contigo"],
    ["Trío Los Panchos", "Un Siglo de Ausencia"],
    ["Miguel Aceves Mejía", "La Barca de Guaymas"],
-   ["Miguel Aceves Mejía", "Tu Sólo Tú"]
+   ["Miguel Aceves Mejía", "Tu Sólo Tú"],
+   ["Trío Tariácuri", "La Feria de las Flores"],
+   ["Trío Tariácuri", "México Lindo"],
+   ["Trío Tariácuri", "Las Dos Huastecas"],
+   ["Trío Tariácuri", "El Fanfarrón"],
+   ["Trío Tariácuri", "La Gallinita"]
   ],
   "1950": [
    ["Pedro Infante", "Amorcito Corazón"],
@@ -82,7 +88,20 @@
    ["Trío Los Panchos", "El Reloj"],
    ["Trío Los Panchos", "Sabrá Dios"],
    ["Miguel Aceves Mejía", "Cielo Rojo"],
-   ["Miguel Aceves Mejía", "La Malagueña"]
+   ["Miguel Aceves Mejía", "La Malagueña"],
+   ["Tito Guízar", "Cuatro Milpas"],
+   ["Tito Guízar", "Adiós Mariquita Linda"],
+   ["Mariachi Vargas de Tecalitlán", "La Culebra"],
+   ["Mariachi Vargas de Tecalitlán", "El Carretero"],
+   ["Trío Calaveras", "La Malagueña"],
+   ["Trío Calaveras", "El Preso Nº9"],
+   ["Cuco Sánchez", "Fallaste Corazón"],
+   ["Cuco Sánchez", "No Soy Monedita de Oro"],
+   ["María Victoria", "Como un Perro"],
+   ["María Victoria", "Mil Besos"],
+   ["Los Tres Diamantes", "Embrujo"],
+   ["Los Locos del Ritmo", "Tus Ojos"],
+   ["Antonio Aguilar", "Laguna De Pesares"]
   ],
   "1960": [
    ["Javier Solís", "Sombras"],
@@ -96,7 +115,28 @@
    ["Armando Manzanero", "Esta Tarde Vi Llover"],
    ["Armando Manzanero", "Contigo Aprendí"],
    ["César Costa", "Mi Pueblo"],
-   ["José Alfredo Jiménez", "Un Mundo Raro"]
+   ["José Alfredo Jiménez", "Un Mundo Raro"],
+   ["Sonora Santanera", "La Boa"],
+   ["Sonora Santanera", "Luces de Nueva York"],
+   ["Los Rebeldes del Rock", "La Hiedra Venenosa"],
+   ["Los Rebeldes del Rock", "Siluetas"],
+   ["Los Locos del Ritmo", "Pólvora"],
+   ["Enrique Guzmán", "Tu Cabeza en Mi Hombro"],
+   ["Enrique Guzmán", "Acompañame"],
+   ["Angélica María", "Johnny El Enojón"],
+   ["Angélica María", "Cuando Me Enamoro"],
+   ["Alberto Vázquez", "Olvídalo"],
+   ["Alberto Vázquez", "Significas Todo para Mí"],
+   ["Marco Antonio Muñiz", "Escandalo"],
+   ["Marco Antonio Muñiz", "Adelante"],
+   ["Lola Beltrán", "Cucurrucucú Paloma"],
+   ["Lola Beltrán", "Huapango Torero"],
+   ["Amalia Mendoza", "Paloma Negra"],
+   ["Amalia Mendoza", "Échame a Mí La Culpa"],
+   ["Lucha Villa", "A Medias de la Noche"],
+   ["Antonio Aguilar", "Gabino Barrera"],
+   ["Roberto Jordán", "Hazme una Señal"],
+   ["Mariachi Vargas de Tecalitlán", "El Cascabel"]
   ],
   "1970": [
    ["José José", "El Triste"],
