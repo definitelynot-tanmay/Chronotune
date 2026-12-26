@@ -16,7 +16,22 @@
   [1920, 1922, "Napulitanata", "Tito Schipa", "78_napulitanata-fair-maiden-of-naples_tito-schipa-s-di-giacomo-p-mario-costa_gbia0021945a"],
   [1920, 1923, "Santa Lucia", "Titta Ruffo", "loc-jukebox-68649-santa-lucia"],
   [1920, 1924, "Santa Lucia luntana", "Beniamino Gigli", "78_santa-lucia-luntana_beniamino-gigli-e-a-mario_gbia0076377a"],
-  [1920, 1925, "'O sole mio", "Tito Schipa", "78_o-sole-mio-my-sunshine_tito-schipa-giovanni-capurro-eduardo-di-capua_gbia0275497b"]
+  [1920, 1925, "'O sole mio", "Tito Schipa", "78_o-sole-mio-my-sunshine_tito-schipa-giovanni-capurro-eduardo-di-capua_gbia0275497b"],
+  [1900, 1902, "La mia canzone", "Enrico Caruso", "CarusoTostilyrCimmino"],
+  [1900, 1903, "Niun mi tema (Otello)", "Francesco Tamagno", "niunmitema1903"],
+  [1900, 1904, "Ave Maria", "Alessandro Moreschi", "AlessandroMoreschi"],
+  [1900, 1906, "Funiculì funiculà", "Francesco Daddi", "FuniculiFuniculaDaddi"],
+  [1900, 1909, "'A ricciulella", "Francesco Daddi", "edba-22425"],
+  [1900, 1909, "Maria, Marì", "Antonio Scotti", "78_maria-maria_antonio-scotti-e-di-capua_gbia0524599b"],
+  [1910, 1912, "Torna a Surriento", "Titta Ruffo", "78_torna-a-surriento_titta-ruffo-de-curtis_gbia0054496a"],
+  [1910, 1912, "Maria, Marì", "Titta Ruffo", "78_maria-mari_titta-ruffo-di-capua_gbia0054496b"],
+  [1910, 1912, "Tarantella sincera", "Enrico Caruso", "Caruso-DeCrescenzo"],
+  [1910, 1917, "Tarantella zampognara", "Michele Lentine e Antonio Papariello", "MicheleLentineEAntonioPaparielloPasseggiataZampognaraColumbiaE3759"],
+  [1910, 1918, "Inno di Garibaldi", "Enrico Caruso", "78_garibaldis-hymn_enrico-caruso-luigi-mercantini_gbia0012708a"],
+  [1920, 1922, "Marechiare", "Tito Schipa", "78_marechiare_tito-schipa-di-giacomo-tosti_gbia0190919b"],
+  [1920, 1923, "Maria mia", "Aurelio Gabrè", "78_maria-mia_aurelio-gabre-albano-bovio_gbia0111827b"],
+  [1920, 1925, "Torna a Surriento", "Giovanni Martinelli", "78_torna-a-surriento_giovanni-martinelli-ernesto-de-curtis_gbia0076380b"],
+  [1920, 1925, "Maria, Marì", "Beniamino Gigli", "78_maria-mari_beniamino-gigli-vincenzo-russo-eduardo-di-capua_gbia0042759a"]
  ],
  "songs": {
   "1920": [
