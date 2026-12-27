@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#08090c" />
+    <title>Page not found — Chronotune</title>
+    <!-- GitHub Pages serves this file at whatever address was asked for, so every link here is absolute. -->
+    <link rel="icon" href="/Chronotune/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Schibsted+Grotesk:wght@400..700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --ground: #08090b; --ivory: #e9e1d2; --ivory-dim: #bdb5a5; --gold: #b99a68; --gold-hi: #d1b584; --gold-lo: #8f774f; color-scheme: dark; }
+      /* the record runs off the right edge; clip it on both, or phones widen the page to fit it */
+      html, body { overflow-x: hidden; }
+      *, *::before, *::after { box-sizing: border-box; }
+      ::selection { background: var(--gold); color: var(--ground); }
+      :focus-visible { outline: 1px solid var(--gold); outline-offset: 4px; border-radius: 999px; }
+      body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: clamp(24px, 5vw, 80px); padding: clamp(24px, 5vw, 80px); background: var(--ground); color: var(--ivory); font: 400 16px/1.55 "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+      h1 { margin: 0 0 20px; font: 400 clamp(2.5rem, 5.6vw, 5rem)/1.04 "Bodoni Moda", Didot, Georgia, serif; letter-spacing: -0.02em; text-wrap: balance; }
+      p { margin: 0 0 36px; max-width: 40ch; color: var(--ivory-dim); }
+      a { display: inline-flex; align-items: center; min-height: 46px; padding: 0 24px; border-radius: 999px; background: var(--gold); color: var(--ground); font-weight: 600; font-size: 14px; text-decoration: none; transition: background 160ms; }
+      a:hover { background: var(--gold-hi); }
+      a:active { background: var(--gold-lo); }
+      svg { display: block; width: min(60vw, 88svh); height: auto; margin: -80px -14vw -80px auto; }
+      @media (orientation: portrait) {
+        body { grid-template-columns: minmax(0, 1fr); align-content: end; }
+        svg { order: -1; width: min(110vw, max(170px, 100svh - 400px)); margin: 0 -24vw 0 auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>There’s no recording at this address</h1>
+      <p>The link may be old or mistyped. Every place and decade is still on the atlas.</p>
+      <a href="/Chronotune/">Go to the atlas</a>
+    </main>
+    <svg viewBox="0 0 400 400" aria-hidden="true" fill="none">
+      <circle cx="200" cy="200" r="199" fill="#101113" stroke="rgba(236,228,211,.22)" />
+      <g stroke="rgba(236,228,211,.09)">
+        <circle cx="200" cy="200" r="186" /><circle cx="200" cy="200" r="174" /><circle cx="200" cy="200" r="162" /><circle cx="200" cy="200" r="150" />
+        <circle cx="200" cy="200" r="138" /><circle cx="200" cy="200" r="126" /><circle cx="200" cy="200" r="114" /><circle cx="200" cy="200" r="102" />
+      </g>
+      <circle cx="200" cy="200" r="66" fill="#b99a68" />
+      <circle cx="200" cy="200" r="54" stroke="rgba(8,9,11,.35)" />
+      <circle cx="200" cy="200" r="5" fill="#08090b" />
+    </svg>
+  </body>
+</html>

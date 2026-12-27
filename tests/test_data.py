@@ -90,6 +90,15 @@ class Page(unittest.TestCase):
         for path in set(re.findall(r'(?:src|href)="\./([^"#?]+)', page)):
             self.assertTrue((ROOT / path).is_file(), path)
 
+    def test_not_found_page_links_work_from_any_address(self):
+        # GitHub Pages serves 404.html at the address that failed, where a relative link would point nowhere.
+        page = (ROOT / '404.html').read_text(encoding='utf-8')
+        for link in re.findall(r'(?:src|href)="([^"]+)"', page):
+            with self.subTest(link=link):
+                self.assertTrue(link.startswith(('https://', '/Chronotune/')), link)
+                if link.startswith('/'):
+                    self.assertTrue((ROOT / link.removeprefix('/Chronotune/')).exists(), link)
+
     def test_named_imports_are_in_the_import_map(self):
         # The site has no build step: a browser cannot load `import x from 'package'` unless the page maps it.
         page = (ROOT / 'index.html').read_text(encoding='utf-8')

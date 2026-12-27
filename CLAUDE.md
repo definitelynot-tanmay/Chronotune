@@ -17,6 +17,7 @@ Interactive atlas of music history: spin a globe, pick a place and a decade, lis
 
 ## Architecture & Map
 - `index.html`, `styles.css`: the page; design tokens and all styling
+- `404.html`: the "page not found" page; its links must be absolute (`/Chronotune/...`)
 - `app.js`: state, atlas, carousel, listening room, comparison, search, saved items, player. `FEATURED` lists the places.
 - `audio.js`: audio controller
 - `threshold.js`: the scroll-driven opening. `reveal.js`: section fade-ins
