@@ -34,5 +34,58 @@
   [1920, 1924, "Fascinating Rhythm", "Cliff Edwards", "78_fascinating-rhythm_cliff-edwards-ukelele-ike-gershwin_gbia0341984b"],
   [1920, 1924, "It Had to Be You", "Isham Jones and His Orchestra", "1924-USA-Archives-1924-04-24-Isham-Jones-Orch-It-Had-to-Be-You-"]
  ],
- "songs": {}
+ "songs": {
+  "1920": [
+   ["Jimmie Rodgers", "Blue Yodel No. 1 (T for Texas)"],
+   ["The Carter Family", "Wildwood Flower"],
+   ["Blind Lemon Jefferson", "Matchbox Blues"],
+   ["Blind Willie Johnson", "Dark Was the Night, Cold Was the Ground"],
+   ["Duke Ellington", "Black Beauty"],
+   ["Louis Armstrong", "Muskrat Ramble"],
+   ["Bix Beiderbecke", "Singin' the Blues"],
+   ["Gene Austin", "My Blue Heaven"],
+   ["Helen Kane", "I Wanna Be Loved by You"]
+  ],
+  "1930": [
+   ["Jimmie Rodgers", "T.B. Blues"],
+   ["Cab Calloway", "Minnie the Moocher"],
+   ["Fats Waller", "Honeysuckle Rose"],
+   ["Billie Holiday", "Billie's Blues"],
+   ["Judy Garland", "Over the Rainbow"],
+   ["Fred Astaire", "Cheek to Cheek"],
+   ["The Carter Family", "Can the Circle Be Unbroken"],
+   ["Skip James", "Devil Got My Woman"],
+   ["Bing Crosby", "Pennies from Heaven"],
+   ["The Mills Brothers", "Tiger Rag"],
+   ["Artie Shaw", "Deep Purple"],
+   ["Coleman Hawkins", "Body and Soul"],
+   ["Robert Johnson", "Sweet Home Chicago"],
+   ["Sons of the Pioneers", "Tumbling Tumbleweeds"],
+   ["Bob Wills", "Steel Guitar Rag"],
+   ["The Ink Spots", "Address Unknown"],
+   ["The Andrews Sisters", "Hold Tight, Hold Tight"],
+   ["Louis Armstrong", "Jeepers Creepers"],
+   ["Sister Rosetta Tharpe", "This Train"]
+  ],
+  "1940": [
+   ["Sister Rosetta Tharpe", "Up Above My Head I Hear Music in the Air"],
+   ["Woody Guthrie", "This Land Is Your Land"],
+   ["Louis Jordan", "Choo Choo Ch'Boogie"],
+   ["Louis Jordan", "Beans and Cornbread"],
+   ["Ella Fitzgerald", "The Frim Fram Sauce"],
+   ["Dizzy Gillespie", "Salt Peanuts"],
+   ["Thelonious Monk", "'Round Midnight"],
+   ["The Andrews Sisters", "Boogie Woogie Bugle Boy"],
+   ["T-Bone Walker", "Call It Stormy Monday But Tuesday Is Just as Bad"],
+   ["Bill Monroe", "Blue Moon of Kentucky"],
+   ["Nat King Cole", "Nature Boy"],
+   ["Peggy Lee", "Why Don't You Do Right"],
+   ["Ernest Tubb", "Walking the Floor Over You"],
+   ["The Ink Spots", "I Don't Want to Set the World on Fire"],
+   ["Doris Day", "Sentimental Journey"],
+   ["Lena Horne", "Stormy Weather"],
+   ["Judy Garland", "The Trolley Song"],
+   ["Hank Williams", "Move It On Over"]
+  ]
+ }
 }
