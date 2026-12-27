@@ -13,9 +13,6 @@
 
 [![The opening: a close-up of a spinning record under the words "Every place has a soundtrack."](assets/share/preview.jpg)](https://definitelynot-tanmay.github.io/Chronotune/)
 
-| 16 featured places | 13 decades | 1,700+ recordings | 190+ sourced notes |
-|:---:|:---:|:---:|:---:|
-
 </div>
 
 ## About
