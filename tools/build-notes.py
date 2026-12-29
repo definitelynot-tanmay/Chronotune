@@ -413,6 +413,8 @@ NOTES = {
     'South Africa': {
         1900: ("Enoch Sontonga, the composer of the Xhosa hymn “Nkosi Sikelel' iAfrika”, died in April 1905.",
                "The African National Congress took the hymn as its official anthem in 1925; shortened, it has opened South Africa's national anthem since 1994."),
+        1910: ("John Knox Bokwe, one of the most celebrated Xhosa hymn writers, played a role in founding what is now the University of Fort Hare in 1916.",
+               "He is best known for “Vuka Deborah”, “Plea for Africa” and “Marriage Song”; he learnt the organ and piano in the house where he worked as a boy."),
         1920: ("Marabi, a keyboard style often played on cheap pedal organs, took shape in South Africa between the 1890s and the 1920s.",
                "It was meant to draw people into shebeens, the illicit township bars, and get them dancing. Its early musicians were typically not recorded."),
         1930: ("Solomon Linda and his a cappella group, the Evening Birds, recorded “Mbube” in 1939.",
