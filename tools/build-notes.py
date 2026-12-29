@@ -60,6 +60,12 @@ NOTES = {
     },
     'India': {
         1900: ("Gauhar Jaan of Kolkata, known as the “gramophone girl”, became India's first celebrity singer and was among the first recorded on 78 rpm discs, around 1902.", ''),
+        1910: ("Rabindranath Tagore wrote the hymn “Bharoto Bhagyo Bidhata” in December 1911, and it was first sung in public that month at the Indian National Congress in Calcutta.",
+               "Its first stanza was adopted as the national anthem, “Jana Gana Mana”, on 24 January 1950."),
+        1920: ("Vishnu Narayan Bhatkhande co-founded the Marris College of Music in Lucknow in 1926.",
+               "It carried that name until 1966 and is now a state university named after him, teaching singing, instruments, rhythm, dance and musicology."),
+        1930: ("Alam Ara, India's first sound film, was released on 14 March 1931, and critics gave its performances and songs the most attention.",
+               "No print or gramophone record of it is known to survive; in 2017 the British Film Institute called it the most important lost film made in India."),
         1940: ("The film songs of this period are playback songs: a singer records the song, and an actor lip-syncs it on screen, so the voice is heard but never seen.",
                "The singer is told the emotional situation of the scene so the voice can carry it."),
         1960: ("The composer duo Shankar–Jaikishan, working from 1949 to 1971, brought a new orchestral richness to Hindi film music across 136 films.",
