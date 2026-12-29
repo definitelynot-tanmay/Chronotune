@@ -1,0 +1,52 @@
+{
+ "country": "India",
+ "store": "in",
+ "extra": true,
+ "archive": [],
+ "songs": {
+  "1910": [
+   ["Zohra Bai", "Koyalia Kok Sunawe", 1914],
+   ["Zohra Bai", "Kajrari Gori Tore Nain Saloune", 1914],
+   ["Zohra Bai", "Teri Kateli Nigahon Ne Mara", 1914],
+   ["Malka Jan", "Papihra Piu Piu Kare", 1914],
+   ["Malka Jan", "Nand Ke Holi Ki Dhom Machi Hai", 1914],
+   ["Peara Saheb", "Rum Jhum Badaria Barse", 1913],
+   ["Peara Saheb", "Chab Dikhla Ja Banke Sanwaria", 1913],
+   ["Peara Saheb", "Ghari Ghari Ave Ghata Kari Re Badaria", 1913],
+   ["Janki Bai", "Balam Niya Dagamag Dole", 1914],
+   ["Janki Bai", "Rasili Tori Akhiyan Re Jiya Lalchaye", 1914],
+   ["Janki Bai", "Gajra Gondhe Re Malniya Bela Bhari Bhari Na", 1914]
+  ],
+  "1920": [
+   ["K.C. Dey", "Ebar Amay Nao Ma Kole", 1929],
+   ["K.C. Dey", "Megha Medur Ghana Chheye", 1929],
+   ["K.C. Dey", "Basa Hara Mor Aasha", 1929],
+   ["K.C. Dey", "Amar Ei Gaaner Bani", 1929]
+  ],
+  "1930": [
+   ["Angurbala", "Bhuli Kemone Aajo Je Mone", 1931],
+   ["Indubala", "Mor Ghumghore Ele Manohar", 1931],
+   ["Vinayakrao Patwardhan", "Sarita Sugandh Shobhe Basant", 1932],
+   ["Abbasuddin Ahmed", "Ore O Dariyar Majhi", 1932],
+   ["Devika Rani", "Mere Hathon Men Tere Haath Rahe", 1933],
+   ["Shanta Apte", "Raat Aai Hai", 1934],
+   ["Kamala Jharia", "O Bidesi Bandhu", 1934],
+   ["K.C. Dey", "Baba Man Ki Ankhen Khol", 1935],
+   ["K.C. Dey", "Teri Gathri Mein Laga Chor", 1935],
+   ["Devika Rani", "Main Ban Ki Chidiya Banke", 1936],
+   ["Devika Rani", "Udi Hawa Mein Jati Hai", 1936],
+   ["Shanta Apte", "Suno Suno Ban Ke Prani", 1936],
+   ["Indubala", "Anjali Laho Mor Sangite", 1936],
+   ["K.C. Dey", "Gokul Se Gaye Girdhari", 1937],
+   ["Hirabai Barodekar", "Suman He Vahile", 1937],
+   ["Devika Rani", "Kit Jaoge Kanhaiya", 1937],
+   ["Shanta Apte", "Ek Tha Raja Ek Thi Rani", 1937],
+   ["Shanta Apte", "In The Worlds Broadfield Of Battle", 1937],
+   ["M.K. Thyagaraja Bhagavathar", "Raadhe Unakku", 1937],
+   ["M.K. Thyagaraja Bhagavathar", "Chandra Suriyar", 1938],
+   ["Devika Rani", "Aaja Ri Nindiya", 1938],
+   ["D.K. Pattammal", "Desa Sevai Syya Vaareer", 1939],
+   ["M.K. Thyagaraja Bhagavathar", "Deenakarunakaranae", 1939]
+  ]
+ }
+}
