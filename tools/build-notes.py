@@ -29,6 +29,8 @@ NOTES = {
                "Southern hip-hop leaned on live or synthesized instruments rather than sampling, and on chants and heavily processed singing."),
         2010: ("Trap, a hip-hop style from the Southern United States named after the Atlanta “trap house”, builds minimal beats from synthesized drums, skittering hi-hats and long, booming 808 kicks.",
                "Its modern sound had emerged by 1999; the word turns up in lyrics from 1991."),
+        2020: ("Beyoncé's Cowboy Carter (2024), an album rooted in country music, spotlights the overlooked contributions of Black pioneers to American music.",
+               "She was the first Black artist to win Best Country Album at the Grammys, and “Texas Hold 'Em” was the first country song by a Black woman to top the Billboard Hot 100."),
     },
     'Japan': {
         1920: ("Ryūkōka, the name now given to Japanese popular music from the late 1920s to the early 1960s, took some of its roots from Western classical music.",
