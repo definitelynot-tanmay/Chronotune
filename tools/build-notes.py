@@ -248,6 +248,8 @@ NOTES = {
                "It became the first solo Latin song to reach the top of Spotify's global daily chart, which earned her a Guinness World Records entry."),
     },
     'Mexico': {
+        1900: ("Miguel Lerdo de Tejada, who has been described as Mexico's first “popular composer”, took his orchestra to the Pan-American Exposition in Buffalo, New York.",
+               "The song “Perjura” was one of his most popular pieces; he also wrote zarzuelas and arranged many traditional songs."),
         1910: ("“La Cucaracha”, a folk song about a cockroach that cannot walk, became popular in the 1910s during the Mexican Revolution.",
                "Its origins are Spanish; the modern song was adapted using the Mexican corrido, and it has many alternative verses."),
         1920: ("Mariachi, long a rural music of western Mexico, was promoted at presidential inaugurations and on the radio in the 1920s as it began to gain national prominence.",
@@ -359,6 +361,8 @@ NOTES = {
     'Jamaica': {
         1900: ("Walter Jekyll's Jamaican Song and Story, first published in 1907, collected the island's folk songs, stories and melodies.",
                "Its four parts are Anancy stories, digging sings, ring tunes and dancing tunes."),
+        1910: ("Songs of Jamaica, Claude McKay's first book, came out in January 1912: the first book-length collection of poetry in Patois by an African-Caribbean writer.",
+               "Walter Jekyll, who had already published a book of Jamaican songs and stories, wrote the introduction to help readers new to the dialect."),
         1920: ("Martha Warren Beckwith's Jamaica Anansi Stories, published in 1924, set down folk music as well as folklore and riddles.",
                "She gathered them from Jamaicans of African descent; the trickster Anansi runs through the whole collection."),
         1930: ("Rastafari developed in Jamaica during the 1930s; its communal meetings, known as groundations, are typified by music and chanting.",
