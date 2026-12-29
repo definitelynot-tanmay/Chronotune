@@ -1,4 +1,5 @@
 """Checks on the archive's own rules. No installs and no network: python -m unittest discover tests"""
+import importlib.util
 import json
 import re
 import unittest
@@ -82,6 +83,29 @@ class Notes(unittest.TestCase):
                     self.assertTrue(source['extract'].strip())
                     self.assertEqual(note['source']['url'], source['url'])
                     self.assertTrue(source['url'].startswith('https://en.wikipedia.org/wiki/'))
+
+
+class AddingSongs(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        spec = importlib.util.spec_from_file_location('add_country', ROOT / 'tools/add-country.py')
+        cls.tool = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(cls.tool)
+
+    def pick(self, dates, year=None):
+        rows = [{'trackId': i, 'trackName': 'Song', 'artistName': 'Singer', 'releaseDate': f'{date}T00:00:00Z', 'previewUrl': 'https://example.com'}
+                for i, date in enumerate(dates)]
+        song = self.tool.apple('in', rows, 1950, 'Song', year)
+        return song and song['released']
+
+    def test_the_earliest_recording_inside_the_decade_is_taken(self):
+        self.assertEqual(self.pick(['2001-01-01', '1958-06-01', '1954-06-01']), '1954-06-01')
+        self.assertIsNone(self.pick(['2001-01-01', '1949-12-31']))
+
+    def test_a_known_year_rejects_misdated_reissues(self):
+        self.assertEqual(self.pick(['1950-01-01', '1957-12-31', '1958-06-01'], 1958), '1958-06-01')
+        self.assertEqual(self.pick(['1950-01-01', '1957-12-31'], 1958), '1957-12-31')
+        self.assertIsNone(self.pick(['1950-01-01', '1954-06-01'], 1958))
 
 
 class Page(unittest.TestCase):

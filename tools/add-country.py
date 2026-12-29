@@ -6,7 +6,8 @@
 A file marked "extra" holds only additions to a place whose first picks live in resolve-songs.py, so it always keeps.
 
 Each tools/countries/<slug>.json lists the picks: Apple catalogue songs by decade ([artist, title], with
-a third item, "search", when the song is outside the artist's 200 best-known tracks) and dated archive
+"search" added when the song is outside the artist's 200 best-known tracks, and the year it really came out
+added when reissues are misdated: only a recording dated within a year of it is then taken) and dated archive
 recordings ([decade, year, title, performer, archive.org identifier]). The rules are those of resolve-songs.py: a song
 is kept only when the catalogue has it, with a preview, dated inside the decade. Archive items must be dated before 1926.
 Needs one request per artist, spaced to stay inside Apple's limit of about 20 a minute."""
@@ -49,13 +50,15 @@ def catalogue(slug, store, artist, title=None):
     return [r for r in saved[key] if r.get('previewUrl') and rules.same_artist(artist, r.get('artistName')) and not rules.bad_version(r)]
 
 
-def apple(store, rows, decade, title):
+def apple(store, rows, decade, title, year=None):
     want = rules.norm(title)
     hits = [r for r in rows if rules.norm(r['trackName']) == want] or [r for r in rows if rules.close(want, rules.norm(r['trackName']))]
     dated = [r for r in hits if (r.get('releaseDate') or '')[:4].isdigit() and decade <= int(r['releaseDate'][:4]) < decade + 10]
+    if year:
+        dated = [r for r in dated if abs(int(r['releaseDate'][:4]) - year) <= 1]
     if not dated:
         return None
-    r = min(dated, key=lambda r: r['releaseDate'])
+    r = min(dated, key=lambda r: (abs(int(r['releaseDate'][:4]) - year) if year else 0, r['releaseDate']))
     return {
         'id': r['trackId'], 'title': r['trackName'], 'artist': r['artistName'], 'album': r.get('collectionName') or '',
         'released': r['releaseDate'][:10], 'year': int(r['releaseDate'][:4]), 'genre': r.get('primaryGenreName') or '',
@@ -97,10 +100,12 @@ def add(slug, keep=False):
     for (decade, year, title, artist, identifier), song in zip(rows, songs):
         found.setdefault(decade, []).append(song) if song else missing.append(f'{decade} {artist} - {title}')
     for decade, picks in spec.get('songs', {}).items():
-        for artist, title, *by_title in picks:
+        for artist, title, *more in picks:
             if keep and listed(found.get(int(decade), []), artist, title):
                 continue
-            song = apple(spec['store'], catalogue(slug, spec['store'], artist, title if by_title else None), int(decade), title)
+            year = next((x for x in more if isinstance(x, int)), None)
+            rows = catalogue(slug, spec['store'], artist, title if 'search' in more else None)
+            song = apple(spec['store'], rows, int(decade), title, year)
             listing = found.setdefault(int(decade), [])
             if song and all(song['id'] != x['id'] for x in listing):
                 listing.append(song)
