@@ -17,7 +17,25 @@
   [1920, 1920, "Turkish March (Beethoven)", "Guiomar Novaes", "78_turkish-march_guiomar-novaes-beethoven_gbia0153222b"],
   [1920, 1920, "Spring Song (Mendelssohn)", "Guiomar Novaes", "78_spring-song_guiomar-novaes-mendelssohn_gbia0153222a"],
   [1920, 1923, "Brazilian National Hymn: Fantasy, Part 1 (Gottschalk)", "Guiomar Novaes", "78_brazilian-national-hymn-fantasy-part-1_guiomar-novaes-gottschalk_gbia0520155a"],
-  [1920, 1923, "Brazilian National Hymn: Fantasy, Part 2 (Gottschalk)", "Guiomar Novaes", "78_brazilian-national-hymn-fantasy-part-2_guiomar-novaes-gottschalk_gbia0520155b"]
+  [1920, 1923, "Brazilian National Hymn: Fantasy, Part 2 (Gottschalk)", "Guiomar Novaes", "78_brazilian-national-hymn-fantasy-part-2_guiomar-novaes-gottschalk_gbia0520155b"],
+  [1900, 1907, "Imitação d'um batuque africano", "César Nunes", "loc-jukebox-324371-imita-o-d-um-batuque-africano"],
+  [1900, 1908, "A madrugada exul", "Roxy King", "loc-jukebox-126387-a-madrugada-exul"],
+  [1900, 1908, "Trovas", "Roxy King", "loc-jukebox-190332-trovas"],
+  [1910, 1910, "O fado liró", "Mário Pinheiro", "loc-jukebox-253940-o-fado-lir"],
+  [1910, 1910, "Só por ti, minha querida", "Mário Pinheiro", "loc-jukebox-129246-s-por-ti-minha-querida"],
+  [1910, 1912, "Crime de amor", "Oreste de Mattos", "loc-jukebox-8458-crime-de-amor"],
+  [1910, 1912, "No leito", "Oreste de Mattos", "loc-jukebox-307137-no-leito"],
+  [1910, 1912, "A feia", "Oscar Veiga", "loc-jukebox-307159-a-feia"],
+  [1910, 1912, "Cardeal", "Oscar Veiga", "loc-jukebox-307138-cardeal"],
+  [1910, 1912, "Deserto do meu peito", "Oscar Veiga", "loc-jukebox-307139-deserto-do-meu-peito"],
+  [1910, 1912, "A' yayásinha", "Aristarcho Brandão", "loc-jukebox-307142-a-yay-sinha"],
+  [1910, 1912, "Stella", "Aristarcho Brandão", "loc-jukebox-8522-stella"],
+  [1910, 1912, "Angelina", "Aristarcho Brandão", "loc-jukebox-307143-angelina"],
+  [1910, 1912, "Olinda", "Aristarcho Brandão", "loc-jukebox-307144-olinda"],
+  [1910, 1912, "Daynéa", "Terceto Fitinhas da Cidade Nova", "loc-jukebox-8551-dayn-a"],
+  [1910, 1912, "Em ti pensando", "Terceto Fitinhas da Cidade Nova", "loc-jukebox-307157-em-ti-pensando"],
+  [1910, 1918, "Capitão Caçula", "Banda do Batalhão Naval", "sem-titulo_202208"],
+  [1920, 1923, "Witches' Dance (MacDowell)", "Guiomar Novaes", "loc-jukebox-67349-witches-dance"]
  ],
  "songs": {
   "1930": [
